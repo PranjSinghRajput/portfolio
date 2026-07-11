@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pranjali Singh | Creative Full-Stack & Android Developer Portfolio</title>
+    <meta name="description" content="Portfolio of Pranjali Singh, a highly passionate Full-Stack and Android Developer. Developer of JaggaHub and LocalRank, specializing in MERN Stack, PHP, and Java.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Share+Tech+Mono&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Cyber Cursor -->
+    <div class="custom-cursor-dot" id="cursor-dot"></div>
+    <div class="custom-cursor-circle" id="cursor-circle"></div>
+
+    <!-- Background Canvas for Connected Particles -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Navigation Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-text">PS</span>
+                <span class="logo-bracket">/&gt;</span>
+            </a>
+            <div class="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#terminal" class="nav-link nav-terminal-btn">Terminal</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-right">
+                <a href="resume.pdf" download class="btn btn-secondary btn-sm" id="cv-download-btn">
+                    <span>CV</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                </a>
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+                    <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                    <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display: none;"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+            </div>
+            <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Toggle Navigation Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Mobile Navigation Overlay -->
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#skills" class="mobile-link">Skills</a>
+        <a href="#projects" class="mobile-link">Projects</a>
+        <a href="#experience" class="mobile-link">Experience</a>
+        <a href="#terminal" class="mobile-link">Terminal Console</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+        <a href="resume.pdf" download class="btn btn-primary" style="margin-top: 1.5rem; width: 80%;">Download CV</a>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-layout">
+        
+        <!-- HERO SECTION -->
+        <section class="hero-section" id="home">
+            <div class="hero-content scroll-reveal">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    <span>Available for Opportunities</span>
+                </div>
+                <h1 class="hero-title">
+                    Hi, I'm <br>
+                    <span class="gradient-text text-glow">Pranjali Singh</span>
+                </h1>
+                <h2 class="hero-subtitle">
+                    <span id="typing-text"></span><span class="typing-cursor">|</span>
+                </h2>
+                <p class="hero-description">
+                    A final-year BCA student and Software Development Intern crafting robust full-stack web solutions and native Android applications. Focused on engineering high-performance architectures, intuitive layouts, and scalable code.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>Explore Projects</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                    </a>
+                    <a href="#contact" class="btn btn-outline">Let's Connect</a>
+                </div>
+            </div>
+            
+            <!-- Quick Stats Grid -->
+            <div class="hero-stats-container scroll-reveal delay-200">
+                <div class="stats-card-3d" data-tilt>
+                    <div class="stats-glow"></div>
+                    <div class="stats-number gradient-text">2+</div>
+                    <div class="stats-label">Live Systems</div>
+                </div>
+                <div class="stats-card-3d" data-tilt>
+                    <div class="stats-glow"></div>
+                    <div class="stats-number gradient-text">5+</div>
+                    <div class="stats-label">Mini Projects</div>
+                </div>
+                <div class="stats-card-3d" data-tilt>
+                    <div class="stats-glow"></div>
+                    <div class="stats-number gradient-text">2025</div>
+                    <div class="stats-label">Technofort Intern</div>
+                </div>
+                <div class="stats-card-3d" data-tilt>
+                    <div class="stats-glow"></div>
+                    <div class="stats-number gradient-text">BCA</div>
+                    <div class="stats-label">TU Final Year</div>
+                </div>
+            </div>
+
+            <!-- Scroll Indicator -->
+            <a href="#about" class="scroll-indicator" aria-label="Scroll to About Section">
+                <span class="scroll-mouse">
+                    <span class="scroll-wheel"></span>
+                </span>
+                <span class="scroll-arrow"></span>
+            </a>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="about-section section-padding" id="about">
+            <div class="section-header scroll-reveal">
+                <div class="section-tag">01 // IDENTITY</div>
+                <h2 class="section-title">Professional Summary</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text scroll-reveal">
+                    <p class="lead-text">
+                        I bridge the gap between robust server architectures and beautiful, responsive user interfaces. 
+                    </p>
+                    <p>
+                        Currently working as a <strong>Software Development Intern</strong> at <em>Technofort Pvt. Ltd.</em>, I collaborate with cross-functional teams to engineer live web projects using PHP and the MERN stack. I design, test, and implement clean-code features that optimize end-user performance.
+                    </p>
+                    <p>
+                        Pursuing a <strong>Bachelor of Computer Application (BCA)</strong> at Tribhuvan University, Nepal, I have grounded myself in database management systems, object-oriented concepts, and advanced network infrastructures. I am passionate about writing highly responsive, component-driven layouts.
+                    </p>
+                    <div class="about-facts">
+                        <div class="fact-item">
+                            <span class="fact-icon">🇳🇵</span>
+                            <div>
+                                <span class="fact-title">Location</span>
+                                <span class="fact-val">Nepalgunj, Banke, Nepal</span>
+                            </div>
+                        </div>
+                        <div class="fact-item">
+                            <span class="fact-icon">💡</span>
+                            <div>
+                                <span class="fact-title">Key Interest</span>
+                                <span class="fact-val">System Performance, Interactive Motion, Clean Architecture</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual scroll-reveal delay-200">
+                    <div class="visual-card" data-tilt>
+                        <div class="visual-accent-border"></div>
+                        <div class="avatar-circle">
+                            <span class="avatar-text">PS</span>
+                        </div>
+                        <h3 class="visual-name">Pranjali Singh</h3>
+                        <p class="visual-role">Full-Stack & Android Developer</p>
+                        <div class="visual-skills-tags">
+                            <span class="tag">MERN Stack</span>
+                            <span class="tag">PHP / MySQL</span>
+                            <span class="tag">Android Java</span>
+                            <span class="tag">SEO Engineering</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section class="skills-section section-padding" id="skills">
+            <div class="section-header scroll-reveal">
+                <div class="section-tag">02 // CAPABILITIES</div>
+                <h2 class="section-title">Core Technologies</h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="skills-grid">
+                <!-- Frontend/MERN -->
+                <div class="skills-panel scroll-reveal">
+                    <div class="panel-glow" style="--accent: var(--cyan);"></div>
+                    <h3 class="panel-title">
+                        <svg class="panel-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--cyan)" stroke-width="2"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5"/><line x1="12" y1="22" x2="12" y2="15.5"/><polyline points="22 8.5 12 15.5 2 8.5"/><polyline points="2 15.5 12 8.5 22 15.5"/><line x1="12" y1="2" x2="12" y2="8.5"/></svg>
+                        MERN Stack & Frontend
+                    </h3>
+                    <ul class="skills-list">
+                        <li>
+                            <div class="skill-info">
+                                <span class="skill-name">React.js</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 80%; --accent: var(--cyan);"></div></div>
+                        </li>
+                        <li>
+                            <div class="skill-info">
+                                <span class="skill-name">Node.js / Express</span>
+                                <span class="skill-percentage">75%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 75%; --accent: var(--cyan);"></div></div>
+                        </li>
+                        <li>
+                            <div class="skill-info">
+                                <span class="skill-name">HTML5 / CSS3 / ES6+ Javascript</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 90%; --accent: var(--cyan);"></div></div>
+                        </li>
+                        <li>
+                            <div class="skill-info">
+                                <span class="skill-name">MongoDB</span>
+                                <span class="skill-percentage">70%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 70%; --accent: var(--cyan);"></div></div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Backend & System -->
+                <div class="skills-panel scroll-reveal delay-100">
+                    <div class="panel-glow" style="--accent: var(--purple);"></div>
+                    <h3 class="panel-title">
+                        <svg class="panel-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--purple)" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
+                        Backend & Relational DB
+                    </h3>
+                    <ul class="skills-list">
+                        <li>
+                            <div class="skill-info">
+                                <span class="skill-name">PHP Core / MVC</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 85%; --accent: var(--purple);"></div></div>
+                        </li>
+                        <li>
+                            <div class="skill-info">
+                                <span class="skill-name">MySQL Database Development</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 85%; --accent: var(--purple);"></div></div>
+                        </li>
+                        <li>
+                            <div class="skill-info">
+                                <span class="skill-name">WordPress Integration & Themes</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 80%; --accent: var(--purple);"></div></div>
+                        </li>
+                        <li>
+                            <div class="skill-info">
+                                <span class="skill-name">Python Scripting</span>
+                                <span class="skill-percentage">50%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 50%; --accent: var(--purple);"></div></div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Mobile / Platforms -->
+                <div class="skills-panel scroll-reveal delay-200">
+                    <div class="panel-glow" style="--accent: var(--cyan);"></div>
+                    <h3 class="panel-title">
+                        <svg class="panel-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--cyan)" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+                        Android & Dev Platforms
+                    </h3>
+                    <ul class="skills-list">
+                        <li>
+                            <div class="skill-info">
+                                <span class="skill-name">Android Native Development (Java)</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 85%; --accent: var(--cyan);"></div></div>
+                        </li>
+                        <li>
+                            <div class="skill-info">
+                                <span class="skill-name">Git & GitHub Version Control</span>
+                                <span class="skill-percentage">75%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 75%; --accent: var(--cyan);"></div></div>
+                        </li>
+                        <li>
+                            <div class="skill-info">
+                                <span class="skill-name">UI Design (Figma)</span>
+                                <span class="skill-percentage">60%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 60%; --accent: var(--cyan);"></div></div>
+                        </li>
+                        <li>
+                            <div class="skill-info">
+                                <span class="skill-name">Deployment & Servers (cPanel, XAMPP)</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 80%; --accent: var(--cyan);"></div></div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="tools-container scroll-reveal">
+                <span class="tools-label">Tools & Platforms Stack:</span>
+                <div class="tools-tags">
+                    <span class="tool-tag">VS Code</span>
+                    <span class="tool-tag">Android Studio</span>
+                    <span class="tool-tag">Postman</span>
+                    <span class="tool-tag">MySQL Workbench</span>
+                    <span class="tool-tag">XAMPP</span>
+                    <span class="tool-tag">cPanel</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section class="projects-section section-padding" id="projects">
+            <div class="section-header scroll-reveal">
+                <div class="section-tag">03 // CREATIONS</div>
+                <h2 class="section-title">Selected Projects</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <!-- Filters -->
+            <div class="project-filters scroll-reveal">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="web">Web System</button>
+                <button class="filter-btn" data-filter="android">Android App</button>
+                <button class="filter-btn" data-filter="recent">Recent</button>
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="projects-grid">
+                
+                <!-- Project 1: JaggaHub -->
+                <div class="project-card web recent scroll-reveal" data-tilt>
+                    <div class="project-glow" style="--accent: var(--cyan);"></div>
+                    <div class="project-badge live">Live Project</div>
+                    <div class="project-content">
+                        <div class="project-tech-icons">
+                            <span class="tech-badge">PHP</span>
+                            <span class="tech-badge">MySQL</span>
+                            <span class="tech-badge">Vanilla JS</span>
+                        </div>
+                        <h3 class="project-title">JaggaHub</h3>
+                        <p class="project-description">
+                            A comprehensive real-estate web engine in Nepal. Allows users to query, register, and organize property lists. Integrates dynamic filters, property specifics, user sessions, and a unified admin backend dashboard.
+                        </p>
+                        <ul class="project-keypoints">
+                            <li>Optimized property matching filter</li>
+                            <li>Secure customer auth and listing CRUD</li>
+                            <li>Deployed and active at jaggahub.com</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="http://jaggahub.com" target="_blank" rel="noopener noreferrer" class="project-link-btn">
+                                <span>Visit Platform</span>
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: LocalRank -->
+                <div class="project-card web recent scroll-reveal delay-100" data-tilt>
+                    <div class="project-glow" style="--accent: var(--purple);"></div>
+                    <div class="project-badge dev">In Development</div>
+                    <div class="project-content">
+                        <div class="project-tech-icons">
+                            <span class="tech-badge">MERN Stack</span>
+                            <span class="tech-badge">SEO API</span>
+                            <span class="tech-badge">Tailwind</span>
+                        </div>
+                        <h3 class="project-title">LocalRank</h3>
+                        <p class="project-description">
+                            An automated SEO audit and tracking platform optimized for small, local business directories. Computes local search ranks, maps citations, checks meta tags, and generates audit reports.
+                        </p>
+                        <ul class="project-keypoints">
+                            <li>Dynamic reporting engine using JSON metrics</li>
+                            <li>Local search results rank monitoring</li>
+                            <li>Dashboard presenting performance gains</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="#" class="project-link-btn disabled">
+                                <span>Code (Reserved)</span>
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Find My Tasker -->
+                <div class="project-card web scroll-reveal delay-200" data-tilt>
+                    <div class="project-glow" style="--accent: var(--cyan);"></div>
+                    <div class="project-badge acad">Academic</div>
+                    <div class="project-content">
+                        <div class="project-tech-icons">
+                            <span class="tech-badge">PHP</span>
+                            <span class="tech-badge">MySQL</span>
+                            <span class="tech-badge">CSS Grid</span>
+                        </div>
+                        <h3 class="project-title">Find My Tasker</h3>
+                        <p class="project-description">
+                            A multi-category system matching local professionals (doctors, engineers, technicians) with customers. Built with custom dashboards for client/service provider setups and booking logs.
+                        </p>
+                        <ul class="project-keypoints">
+                            <li>Multi-role registration and secure access</li>
+                            <li>Interactive booking calendar system</li>
+                            <li>Relational database schema normalization</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="#" class="project-link-btn">
+                                <span>Source Code</span>
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: Complaint Management System -->
+                <div class="project-card web recent scroll-reveal" data-tilt>
+                    <div class="project-glow" style="--accent: var(--purple);"></div>
+                    <div class="project-badge system">System App</div>
+                    <div class="project-content">
+                        <div class="project-tech-icons">
+                            <span class="tech-badge">HTML5</span>
+                            <span class="tech-badge">Vanilla JS</span>
+                            <span class="tech-badge">MySQL</span>
+                        </div>
+                        <h3 class="project-title">Complaint Tracker</h3>
+                        <p class="project-description">
+                            A local government tracking platform where residents report civil issues (road anomalies, utilities). Features real-time status tracker, ticket assignments, and administrative dashboards.
+                        </p>
+                        <ul class="project-keypoints">
+                            <li>Issue submission with media and tags</li>
+                            <li>Status progression logs (Pending, Active, Solved)</li>
+                            <li>Filtering and exportable reports</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="#" class="project-link-btn">
+                                <span>Source Code</span>
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5: Advanced BMI Calculator -->
+                <div class="project-card android scroll-reveal delay-100" data-tilt>
+                    <div class="project-glow" style="--accent: var(--cyan);"></div>
+                    <div class="project-badge mobile">Android Java</div>
+                    <div class="project-content">
+                        <div class="project-tech-icons">
+                            <span class="tech-badge">Java</span>
+                            <span class="tech-badge">Android SDK</span>
+                            <span class="tech-badge">XML Layout</span>
+                        </div>
+                        <h3 class="project-title">Advanced BMI Calculator</h3>
+                        <p class="project-description">
+                            A native Android App evaluating body mass indicators dynamically. Includes category markers (Normal, Overweight), historical logs tracking metrics, and smooth multi-user profiles.
+                        </p>
+                        <ul class="project-keypoints">
+                            <li>Responsive vector XML interface</li>
+                            <li>SQLite database backing for historic records</li>
+                            <li>Lightweight, targeting low-latency devices</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="#" class="project-link-btn">
+                                <span>Source Code</span>
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- RETRO INTERACTIVE TERMINAL SECTION -->
+        <section class="terminal-section section-padding" id="terminal">
+            <div class="section-header scroll-reveal">
+                <div class="section-tag">04 // INTERACTIVE DATABASE</div>
+                <h2 class="section-title">Developer Console</h2>
+                <div class="section-line"></div>
+            </div>
+            
+            <div class="terminal-container scroll-reveal">
+                <div class="terminal-header">
+                    <div class="terminal-dots">
+                        <span class="terminal-dot dot-close"></span>
+                        <span class="terminal-dot dot-minimize"></span>
+                        <span class="terminal-dot dot-expand"></span>
+                    </div>
+                    <div class="terminal-title">guest@pranjali-singh: ~</div>
+                </div>
+                <div class="terminal-body" id="terminal-body">
+                    <div class="terminal-line">System Initialization: complete. Connection secure.</div>
+                    <div class="terminal-line">Type <span class="cmd-text">help</span> to view available queries.</div>
+                    <br>
+                    <div id="terminal-output"></div>
+                    <div class="terminal-input-line">
+                        <span class="terminal-prompt">guest@pranjali-singh:~$</span>
+                        <input type="text" id="terminal-input" autocomplete="off" autofocus spellcheck="false">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TIMELINE/EXPERIENCE SECTION -->
+        <section class="experience-section section-padding" id="experience">
+            <div class="section-header scroll-reveal">
+                <div class="section-tag">05 // TIMELINE</div>
+                <h2 class="section-title">Experience & Education</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="timeline-container">
+                
+                <!-- Timeline item 1: Internship -->
+                <div class="timeline-item scroll-reveal">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2025 - Present</div>
+                    <div class="timeline-content">
+                        <div class="timeline-badge">Work Experience</div>
+                        <h3 class="timeline-title">Software Development Intern</h3>
+                        <h4 class="timeline-subtitle">Technofort Pvt. Ltd.</h4>
+                        <p class="timeline-desc">
+                            Working directly on active industry systems. Customizing MERN Stack and PHP environments, enhancing user flow logic, verifying performance parameters, and collaborating within development squads.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline item 2: BCA -->
+                <div class="timeline-item scroll-reveal delay-100">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2022 - 2025</div>
+                    <div class="timeline-content">
+                        <div class="timeline-badge acad">Academic</div>
+                        <h3 class="timeline-title">Bachelor of Computer Application (BCA)</h3>
+                        <h4 class="timeline-subtitle">Tribhuvan University, Nepal</h4>
+                        <p class="timeline-desc">
+                            Engaging in deep study of full-stack engineering, databases, networks, structured programming paradigms, and OOP systems. Consistent academic excellence.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline item 3: Trainings -->
+                <div class="timeline-item scroll-reveal delay-200">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2021 - 2022</div>
+                    <div class="timeline-content">
+                        <div class="timeline-badge cert">Certification</div>
+                        <h3 class="timeline-title">Web Dev Bootcamp & Network Training</h3>
+                        <h4 class="timeline-subtitle">MERN + WordPress + Hardware/CCTV</h4>
+                        <p class="timeline-desc">
+                            Acquired practical methodologies in full MERN stack integration, cPanel management, local system networking, and diagnostic maintenance.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Timeline item 4: School -->
+                <div class="timeline-item scroll-reveal delay-300">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2018 - 2020</div>
+                    <div class="timeline-content">
+                        <div class="timeline-badge acad">Schooling</div>
+                        <h3 class="timeline-title">Intermediate in Science (I.Sc.)</h3>
+                        <h4 class="timeline-subtitle">Holy-Land H.S. School, Nepalgunj</h4>
+                        <p class="timeline-desc">
+                            Core scientific study focusing heavily on Mathematics and Physics concepts, building logical thinking foundations.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section class="contact-section section-padding" id="contact">
+            <div class="section-header scroll-reveal">
+                <div class="section-tag">06 // CONNECTION</div>
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info-panel scroll-reveal">
+                    <h3 class="contact-panel-title">Let's craft something exceptional</h3>
+                    <p class="contact-panel-desc">
+                        Whether looking for a software developer intern, interested in discussing real estate system structures, or wishing to review SEO audit integrations, my inbox is open.
+                    </p>
+                    
+                    <div class="contact-details">
+                        <div class="detail-row">
+                            <span class="detail-icon">✉️</span>
+                            <a href="mailto:pranjalinpj1708@gmail.com" class="detail-link">pranjalinpj1708@gmail.com</a>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-icon">📞</span>
+                            <a href="tel:+9779826548758" class="detail-link">+977 9826548758</a>
+                        </div>
+                        <div class="detail-row">
+                            <span class="detail-icon">📍</span>
+                            <span>Nepalgunj-5, Banke, Nepal</span>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                        </a>
+                        <a href="#" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-form-panel scroll-reveal delay-200">
+                    <form class="cyber-form" id="contact-form">
+                        <div class="form-row">
+                            <div class="input-group">
+                                <input type="text" id="form-name" required placeholder=" ">
+                                <label for="form-name">Full Name</label>
+                                <span class="input-glow-bar"></span>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="input-group">
+                                <input type="email" id="form-email" required placeholder=" ">
+                                <label for="form-email">Email Address</label>
+                                <span class="input-glow-bar"></span>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="input-group">
+                                <textarea id="form-message" rows="5" required placeholder=" "></textarea>
+                                <label for="form-message">Your Message</label>
+                                <span class="input-glow-bar"></span>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <span>Dispatch Message</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                        </button>
+                    </form>
+                    <div class="form-feedback" id="form-feedback"></div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p>&copy; 2026 Pranjali Singh. Built with Vanilla Web Tech.</p>
+            <p class="footer-note">Designed to inspire senior developers.</p>
+        </div>
+    </footer>
+
+    <!-- Custom Logic -->
+    <script src="script.js"></script>
+</body>
+</html>
